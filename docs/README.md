@@ -1,0 +1,15 @@
+# Documentación paso a paso
+
+1. [Descripción general](01-descripcion-general.md)
+2. [Identificación del problema](02-identificacion-del-problema.md)
+3. [Objetivos y alcance](03-objetivos-y-alcance.md)
+4. [Requisitos](04-requisitos.md)
+5. [Planificación y roles](05-planificacion-y-roles.md)
+6. [Prototipo e interfaz](06-prototipo-e-interfaz.md)
+7. [Base de datos](07-base-de-datos.md)
+8. [Desarrollo e integración](08-desarrollo-e-integracion.md)
+9. [Pruebas y validación](09-pruebas-y-validacion.md)
+10. [Documentación](10-documentacion.md)
+11. [Presentación final](11-presentacion-final.md)
+12. [Plan de respaldo](12-plan-de-respaldo.md)
+13. [Seguridad y privacidad](13-seguridad-y-privacidad.md)

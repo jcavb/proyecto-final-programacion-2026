@@ -41,3 +41,19 @@ github.com/liomessi/proyecto
 ```
 [github.com/liomessi/proyecto](https://github.com/kmyklis/Proyecto-Final-2026/tree/main)
 ```
+---
+
+**Nombre del Grupo:** Chanchufleta
+
+**Integrantes:**
+- Jorge Badani
+- Renato Vásquez
+- Gabriel Meneses
+- Elian Sepúlveda
+- Benjamín Suárez
+
+**Enlace del Repositorio:**
+```
+github.com/g4mg-dumb/Recicla-mas
+```
+---

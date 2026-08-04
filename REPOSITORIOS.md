@@ -57,3 +57,17 @@ github.com/liomessi/proyecto
 github.com/g4mg-dumb/Recicla-mas
 ```
 ---
+**Nombre del Grupo:** NovaCode
+**Integrantes:**
+- Miguel Choque
+- Samara Caceres
+- Cristian Chambi
+- Danitza Gonzales
+- Dajyaly Espinoza
+- Arlette Viveros
+
+**Enlace del Repositorio:**
+´´´
+https://github.com/sa-mara-ups/proyecto2.1/tree/main
+´´´
+---

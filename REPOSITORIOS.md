@@ -24,20 +24,20 @@ github.com/liomessi/proyecto
 
 ---
 
-## Proyecto Registrados
+## Proyectos Registrados
 
-> Agrega aquí los datos de tu grupo siguiendo el formato anterior
-
-**Nombre del Grupo:** El proyecto 404
+**Nombre del Grupo:** Chanchufleta
 
 **Integrantes:**
-- Liseth Capia
-- Alejandra Mamani
-- Isabel Fernandez
-- Francisca Calle
-- Beymar Quispe
+- Jorge Badani
+- Renato Vásquez
+- Benjamín Suárez
+- Gabriel Meneses
+- Elian Sepúlveda
 
 **Enlace del Repositorio:**
 ```
-[github.com/liomessi/proyecto](https://github.com/kmyklis/Proyecto-Final-2026/tree/main)
+https://github.com/g4mg-dumb/Recicla-mas
 ```
+
+---

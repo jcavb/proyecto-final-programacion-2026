@@ -24,6 +24,20 @@ github.com/liomessi/proyecto
 
 ---
 
-## Proyectos Registrados
+## Proyecto Registrados
 
 > Agrega aquí los datos de tu grupo siguiendo el formato anterior
+
+**Nombre del Grupo:** El proyecto 404
+
+**Integrantes:**
+- Liseth Capia
+- Alejandra Mamani
+- Isabel Fernandez
+- Francisca Calle
+- Beymar Quispe
+
+**Enlace del Repositorio:**
+```
+[github.com/liomessi/proyecto](https://github.com/kmyklis/Proyecto-Final-2026/tree/main)
+```

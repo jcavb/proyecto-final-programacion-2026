@@ -24,20 +24,19 @@ github.com/liomessi/proyecto
 
 ---
 
-## Proyecto Registrados
+## Proyectos Registrados
 
 > Agrega aquí los datos de tu grupo siguiendo el formato anterior
 
-**Nombre del Grupo:** El proyecto 404
+**Nombre del Grupo:** NovaCode
 
 **Integrantes:**
-- Liseth Capia
-- Alejandra Mamani
-- Isabel Fernandez
-- Francisca Calle
-- Beymar Quispe
+- Miguel Choque
+- Samara Caceres
+- Cristhian Chambi
+- Dajyaly Espinoza
+- Danitza Gonzales
+- Arlette Viveros
 
-**Enlace del Repositorio:**
-```
-[github.com/liomessi/proyecto](https://github.com/kmyklis/Proyecto-Final-2026/tree/main)
-```
+**Enlace del Repositorio:
+https://github.com/sa-mara-ups/proyecto2.1

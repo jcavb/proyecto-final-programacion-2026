@@ -8,18 +8,18 @@ Completa la información de tu grupo siguiendo este ejemplo:
 
 ### Ejemplo
 
-**Nombre del Grupo:** Dream Team
+**Nombre del Grupo:** El proyecto 404
 
 **Integrantes:**
-- Lionel Messi
-- Kylian Mbappé
-- Cristiano Ronaldo
-- Lamine Yamal
-- Erling Haaland
+- Liseth Capia
+- Alejandra Mamani
+- Isabel Fernandez
+- Francisca Calle
+- Beymar Quispe
 
 **Enlace del Repositorio:**
 ```
-github.com/liomessi/proyecto
+[github.com/liomessi/proyecto](https://github.com/kmyklis/Proyecto-Final-2026)
 ```
 
 ---

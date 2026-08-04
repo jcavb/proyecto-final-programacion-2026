@@ -1,8 +1,29 @@
-# Respositorios de los proyectos
+# Repositorios de los Proyectos
 
-Escribir aquí el enlace del repositorio del proyecto.
+En este documento se registran los enlaces de los repositorios de todos los proyectos.
 
-Ejemplo:
-nombre grupo: Dream Team
-integrantes: Lionel Messi, Kyliam Mbappé, Cristiano Ronaldo, Lamine Yamal, Erling Haaland.
-enlace: github.com/liomessi/proyecto
+## Formato
+
+Completa la información de tu grupo siguiendo este ejemplo:
+
+### Ejemplo
+
+**Nombre del Grupo:** Dream Team
+
+**Integrantes:**
+- Lionel Messi
+- Kylian Mbappé
+- Cristiano Ronaldo
+- Lamine Yamal
+- Erling Haaland
+
+**Enlace del Repositorio:**
+```
+github.com/liomessi/proyecto
+```
+
+---
+
+## Proyectos Registrados
+
+> Agrega aquí los datos de tu grupo siguiendo el formato anterior

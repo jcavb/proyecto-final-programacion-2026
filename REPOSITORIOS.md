@@ -58,6 +58,7 @@ github.com/g4mg-dumb/Recicla-mas
 ```
 ---
 **Nombre del Grupo:** NovaCode
+
 **Integrantes:**
 - Miguel Choque
 - Samara Caceres
@@ -67,7 +68,7 @@ github.com/g4mg-dumb/Recicla-mas
 - Arlette Viveros
 
 **Enlace del Repositorio:**
-´´´
+```
 https://github.com/sa-mara-ups/proyecto2.1/tree/main
-´´´
+```
 ---

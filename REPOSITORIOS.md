@@ -77,6 +77,7 @@ https://github.com/sa-mara-ups/proyecto2.1/tree/main
 **Integrantes:**
 - Vicente Diaz
 - Matias Trigo
+- Benjamin Garate
 - Erick Lopez
 - Daniel Vega
 - Josue Castillo

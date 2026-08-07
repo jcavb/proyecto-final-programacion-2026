@@ -87,3 +87,17 @@ https://github.com/sa-mara-ups/proyecto2.1/tree/main
 https://github.com/Matrigx/los_robloxianos
 ```
 ---
+
+**Nombre del Grupo:** Cherrys
+
+**Integrantes:**
+- Jaqueline Rojo
+- Krishna Rivera
+- Jhassmin Huanca
+- Paloma Ramos
+- Lucy Zapata
+
+**Enlace del Repositorio:**
+```
+https://github.com/jaquelinerojoal-hub/proyecto
+```

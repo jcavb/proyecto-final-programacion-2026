@@ -1,7 +1,8 @@
 # Objetivos y alcance
 
 ## Objetivo general
-
+Desarrollar una aplicacion movil de navegacion del Liceo Antonio Varas de la Barra,
+para facilitar la ubicacion de las salas de clases, mediante el uso de un mapa interactivo.
 
 ## Objetivos específicos
 
@@ -15,15 +16,15 @@
 
 ## Alcance: incluye
 
-- 
+- El mapa abarcara las salas de clases.
 - 
 - 
 
 ## Alcance: no incluye
-
-- 
-- 
-- 
+El mapa no incluira
+- los baños
+- bodegas
+- comedor
 
 ## Resultado esperado al 27/10/2026
 
